@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Editor",
+  "description": "An AI-powered image editing application that allows users to modify uploaded images using text prompts via the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
